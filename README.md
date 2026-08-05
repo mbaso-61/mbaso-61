@@ -148,11 +148,11 @@ Well-documented walkthroughs, notes, and lessons learned from completed rooms.
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://tryhackme.com/p/thedarkliight">
+<a href="https://tryhackme.com/p/thedarkliight" target="_blank">
 <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red"/>
 </a>
 
-<a href="https://www.root-me.org/thedarkliigth">
+<a href="https://www.root-me.org/thedarkliigth" target="_blank">
 <img src="https://img.shields.io/badge/Root--Me-000000?style=for-the-badge"/>
 </a>
 
