@@ -7,7 +7,6 @@ Cybersecurity Engineering Student passionate about Offensive Security, Web Appli
 
 I enjoy building secure systems, analyzing vulnerabilities, and continuously expanding my cybersecurity knowledge through hands-on projects and research.
 
---
 ## About Me
 
 - 🎓 Cybersecurity Engineering Student
