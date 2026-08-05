@@ -1,18 +1,7 @@
 ## Hi there 👋
-┌────────────────────────────────────────────────────┐
-│                  BANNIÈRE ANIMÉE                   │
-├────────────────────────────────────────────────────┤
-│ 👋 Hi, I'm Mohamed Bachir                          │
-│ Cybersecurity Engineer • Offensive Security        │
-├────────────────────────────────────────────────────┤
-│ 🚀 Current Focus                                  │
-│ 🛡️ Featured Projects                              │
-│ 📜 Certifications                                 │
-│ 📈 GitHub Stats                                   │
-│ 🧠 Security Roadmap                               │
-│ 📚 Research                                       │
-│ 🌍 Connect                                        │
-└────────────────────────────────────────────────────┘
+<p align="center">
+  <img src="assets/banner.png" alt="GitHub Banner" width="100%">
+</p>
 <!--
 **mbaso-61/mbaso-61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
