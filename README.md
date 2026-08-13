@@ -130,7 +130,7 @@ Well-documented walkthroughs, notes, and lessons learned from completed rooms.
 
 🔄 Cisco CCNA 1
 
-🔄 CompTIA Security+
+🔄 eJPT
 
 ## 🌐 Let's Connect
 
