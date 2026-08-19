@@ -14,7 +14,7 @@ I enjoy building secure systems, discovering vulnerabilities, and developing pra
 - 🌐 Interested in Computer Systems & Networks
 - 🤖 Exploring AI Security & LLM Security
 - 🐍 Python Developer
-- 📚 Active TryHackMe Learner (Top 3% Global)
+- 📚 Active TryHackMe Learner (Top 2% Global)
 
 ## 🚀 Currently Working On
 
