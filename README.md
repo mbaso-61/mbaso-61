@@ -4,7 +4,7 @@
 
 # Hi, I'm Mohamed Bachir 👋
 
-Cybersecurity engineering student at JUNIA (Lille, France), focused on offensive security, web application security, and systems & networks. I learn by building tools and labs.
+Cybersecurity engineering student at JUNIA ISEN(Lille, France), focused on offensive security, web application security, and systems & networks. I learn by building tools and labs.
 
 > 🎯 **Looking for a 6-month internship starting February 2027** in penetration testing, Cyber Range or SOC/SIEM.
 >
